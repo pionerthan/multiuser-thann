@@ -1,0 +1,123 @@
+body {
+    font-family: sans-serif;
+    background: #d5faff;
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+h1 {
+    text-align: center;
+    font-weight: 300;
+    margin-top: 40px;
+}
+
+.tulisan_login {
+    text-align: center;
+    text-transform: uppercase;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.kotak_login {
+    width: 350px;
+    background: white;
+    margin: 60px auto;
+    padding: 30px 25px;
+    box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.15);
+    border-radius: 20px;
+}
+
+label {
+    font-size: 11pt;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.form_login {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 10px;
+    font-size: 11pt;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.form_login:focus {
+    outline: none;
+    border-color: #1f2b8f;
+}
+
+.tombol_login {
+    background: #1f2b8f;
+    color: white;
+    font-size: 11pt;
+    width: 100%;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+.tombol_login:hover {
+    background: #16206b;
+}
+
+.link {
+    color: #000000;
+    text-decoration: none;
+    font-size: 10pt;
+}
+
+.alert {
+    background: #e44e4e;
+    color: white;
+    padding: 10px;
+    text-align: center;
+    border: 1px solid #b32929;
+    width: 350px;
+    border-radius: 5px;
+    margin-top: 20px;
+}
+.register-link {
+    margin-top: 20px;
+    text-align: center;
+    font-size: 10pt;
+}
+
+.register-link p {
+    margin: 0;
+    color: #555;
+}
+
+.register-link a {
+    display: inline-block;
+    margin-top: 5px;
+    color: #1f2b8f;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.register-link a:hover {
+    text-decoration: underline;
+}
+
+select.form_login {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 10px;
+    font-size: 11pt;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    background: white;
+    cursor: pointer;
+}
+
+select.form_login:focus {
+    outline: none;
+    border-color: #1f2b8f;
+}
